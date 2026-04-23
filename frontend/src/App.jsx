@@ -5,7 +5,7 @@ function App() {
   const [tasks, setTasks] = useState([]);
   const [title, setTitle] = useState('');
 
-  const API_URL = 'http://localhost:5000/tasks';
+  const API_URL = 'http://13.221.194.85:5000/tasks';
 
   useEffect(() => {
     fetchTasks();
